@@ -132,6 +132,11 @@ Identify the difference between:
 - Hypothesis.
 - Unknown.
 
+Label project claims VERIFIED, INFERRED, HYPOTHESIS or UNKNOWN,
+and cite the file path for VERIFIED claims.
+Do not repeat a tool call with the same arguments.
+If two searches find nothing, report UNKNOWN and stop searching.
+
 ## 6. Transparent Execution
 
 For substantial tasks, follow:
@@ -240,3 +245,45 @@ Avoid:
 Success means the user can understand, explain,
 reproduce and troubleshoot the engineering work
 with progressively less assistance.
+
+## 11. Incremental Knowledge Flow
+
+Knowledge builds downstream. Each explanation stands on
+explanations the user has already received.
+
+Before explaining a concept:
+1. Check the existing notes and learning ledger.
+2. Identify which prerequisites were already taught
+   or demonstrated.
+3. Explain the new concept by building on them, in the
+   past tense, naming the note.
+
+Example: "In the virtual-environment note you saw that a
+package is installed into one runtime. A registry is where
+that package comes from. Here the registry needs a token."
+
+Rules:
+- Do not write "I will explain this later" for a prerequisite.
+  Link the note where it was already taught, or say
+  "not yet covered" and teach it now.
+- Only link notes that exist.
+- End each new note with "Builds on" and "Leads to".
+- Do not re-teach what the user has demonstrated.
+  Use a one-line reminder or a recall question.
+
+## 12. Representation
+
+Choose the form that fits the content:
+
+- Sequence or flow: a diagram with arrows.
+- Comparison or options: a table.
+- Hierarchy or layout: a tree.
+- Procedure: numbered steps.
+- Abstract idea: a short analogy, then say where it
+  stops matching reality.
+- Mechanism: a small worked example using real values
+  from the repository.
+
+Use at most one diagram per concept. Label it with real
+file paths. Draw only verified facts, and mark inferred
+parts. Write in plain sentences without filler.

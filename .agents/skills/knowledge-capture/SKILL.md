@@ -1,4 +1,3 @@
-
 ---
 name: knowledge-capture
 description: Convert verified engineering discoveries into concise, task-oriented references, command cards, concept notes and learning assessments.
@@ -49,6 +48,24 @@ Every task document should begin with:
 
 Put explanations and additional references afterwards.
 
+## Link Notes into a Chain
+
+Each note states what it builds on and what it leads to.
+
+- Builds on: earlier notes, linked by name.
+- Leads to: later notes that depend on this one.
+- Link only notes that exist. Update the earlier note's
+  "Leads to" when a new note is added.
+
+Write explanations in the past tense relative to earlier notes:
+"As recorded in the package-manager note, ...".
+
+## Show Knowledge Visually
+
+Use a diagram for flows, a table for comparisons,
+a tree for structure and a worked example for mechanisms.
+Keep each one small and label it with real file paths.
+
 ## Evidence and Confidence
 
 For every important finding, record:
@@ -98,6 +115,7 @@ After meaningful tasks, update:
 - Important decisions.
 - Common mistakes.
 - Recall assessment results.
+- Which earlier notes each new note built on.
 
 Record demonstrated ability, not just topics
 that were explained.

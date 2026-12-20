@@ -1,4 +1,3 @@
-
 ---
 name: repo-reconnaissance
 description: Investigate unfamiliar software repositories like an experienced senior engineer. Use when onboarding to a repository, mapping architecture, understanding execution flow, identifying critical components or assessing repository health.
@@ -15,6 +14,13 @@ Do not read every file sequentially.
 
 Use progressive investigation: broad understanding first,
 important execution paths next, implementation details last.
+
+## Working Limits
+
+Use at most 12 tool calls before the first summary.
+Read large files in parts. Do not print them whole.
+Trace at most two workflows, then ask before tracing more.
+Label each claim VERIFIED, INFERRED, HYPOTHESIS or UNKNOWN.
 
 ## Phase 1: Establish Context
 
@@ -154,6 +160,12 @@ For each major finding, show:
 
 Make the investigation process visible.
 
+When a finding depends on a concept already taught,
+name the earlier note and build on it.
+For example: "As in the package-manager note, ...".
+Show the execution path as a diagram with file paths.
+Use a table for the important-file map.
+
 ## Required Deliverables
 
 Create or update:
@@ -183,3 +195,7 @@ Do not infer runtime behaviour solely from filenames.
 
 Use tests, execution traces and source evidence
 to validate important conclusions.
+
+If a search finds nothing twice, report UNKNOWN
+and name the file that would answer it.
+Stop when the deliverables are complete.

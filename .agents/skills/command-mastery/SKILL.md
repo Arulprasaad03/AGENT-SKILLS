@@ -1,4 +1,3 @@
-
 ---
 name: command-mastery
 description: Teach, document and assess the user's ability to independently reproduce important engineering commands and workflows.
@@ -46,6 +45,7 @@ For each important command, record:
 - Common errors.
 - Safe alternatives.
 - Source and verification status.
+- Builds on: the concept notes the command relies on.
 
 ## Workflow Learning
 
@@ -58,6 +58,19 @@ For every important operational task:
 5. Ask the user to reproduce them without copying.
 6. Identify mistakes and explain their causes.
 7. Repeat until the user can perform the task independently.
+
+## Connect Commands to Prior Knowledge
+
+Explain each command using concepts already taught.
+For example: "This installs into the environment you created
+in the virtual-environment note."
+If the concept is not yet covered, teach it first.
+
+## When a Command Fails
+
+Read the error. Form one hypothesis. Change one thing.
+Do not repeat an identical failing command.
+Report the real error text, not a summary.
 
 ## Recall Stages
 

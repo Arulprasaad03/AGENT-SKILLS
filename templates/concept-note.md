@@ -11,6 +11,11 @@
 
 [What I need to understand first]
 
+## Builds on / Leads to
+
+Builds on: [earlier notes, linked by name]
+Leads to: [later notes]
+
 ## Simple mental model
 
 [Short memorable explanation]
@@ -18,6 +23,8 @@
 ## How it works
 
 [Mechanism and components]
+
+[Add a small diagram, table or worked example where it helps]
 
 ## Where it appears in my project
 

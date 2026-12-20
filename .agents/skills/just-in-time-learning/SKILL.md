@@ -1,4 +1,3 @@
-
 ---
 name: just-in-time-learning
 description: Teach unfamiliar programming, tooling, architecture, infrastructure and engineering concepts in the correct prerequisite sequence while working on real tasks.
@@ -20,7 +19,8 @@ For every unfamiliar concept:
 
 1. Identify the concept.
 2. Identify its prerequisites.
-3. Determine what the user already needs to know.
+3. Check the notes and learning ledger for what the user has already
+   been taught or has demonstrated. Determine what is still missing.
 4. Teach missing prerequisites in order.
 5. Explain the concept.
 6. Demonstrate how it works.
@@ -40,6 +40,10 @@ Describe the current technical situation.
 ### What concept is involved?
 Give a simple definition and the problem it solves.
 
+### What does this build on?
+Name the earlier notes or explanations this relies on,
+in the past tense. Then state what is new.
+
 ### How does it work?
 Explain the mechanism and important components.
 
@@ -51,6 +55,27 @@ Provide a concise mental model.
 
 ### Optional deeper learning
 Provide official documentation and related concepts.
+
+## Build on What Was Already Taught
+
+Knowledge flows downstream. Explain new concepts as
+extensions of ones already covered.
+
+- Say "as you saw in <note>", not "we will cover this later".
+- If a prerequisite was not covered, say "not yet covered"
+  and teach it first.
+- Only reference notes that exist.
+- Close with "Builds on" and "Leads to" links.
+
+## Choose the Right Representation
+
+- Flow or sequence: diagram with arrows.
+- Options or differences: table.
+- Structure: tree.
+- Abstract idea: short analogy, then where the analogy breaks.
+- Mechanism: small worked example with real repository values.
+
+One diagram per concept. Label it with real file paths.
 
 ## Context Levels
 
