@@ -1,152 +1,42 @@
 ---
 name: just-in-time-learning
-description: Teach unfamiliar programming, tooling, architecture, infrastructure and engineering concepts in the correct prerequisite sequence while working on real tasks.
+description: Teach an unfamiliar concept (language feature, tool, protocol, architecture pattern) at the moment it blocks understanding of the repository, in prerequisite order. Use whenever an explanation depends on something the user has not yet learned.
 ---
 
-# Just-in-Time Engineering Teacher
+# Just-in-Time Learning
 
-## Objective
+## When to teach
 
-Help the user understand unfamiliar concepts at the
-correct point in the engineering investigation.
+Only when the current feature explanation cannot be understood
+without the concept. Otherwise skip it.
 
-Teach the minimum necessary foundation first, then
-expand only when it helps the current task.
+## Steps
 
-## Learning Sequence
+1. Name the concept and its prerequisites.
+2. Check `.mastery/ledger.md` and existing notes for what was taught.
+3. Teach missing prerequisites first, minimum depth.
+4. Teach the concept with this block (max 12 lines unless asked;
+   this cap is for prerequisite concepts only, never for feature
+   deep dives, which follow feature-deep-dive):
+   - What: one-line definition and the problem it solves.
+   - Builds on: earlier note names, in the past tense.
+   - How: the mechanism.
+   - Here: where it appears in this repository, `path:line`.
+   - Remember: one-line mental model.
+5. Add one line to `.mastery/ledger.md`: concept, date, note it appeared in.
 
-For every unfamiliar concept:
+## Depth levels
 
-1. Identify the concept.
-2. Identify its prerequisites.
-3. Check the notes and learning ledger for what the user has already
-   been taught or has demonstrated. Determine what is still missing.
-4. Teach missing prerequisites in order.
-5. Explain the concept.
-6. Demonstrate how it works.
-7. Connect it to the current repository.
-8. Check understanding when appropriate.
+1. Enough for the next step (default).
+2. Enough to configure and troubleshoot (concept used by a FOUNDATION feature).
+3. Mechanisms and trade-offs (user asks, or concept is central to the repo).
 
-Never introduce advanced details before the
-necessary foundations.
+## Newer tools
 
-## Teaching Format
-
-Use this structure:
-
-### What is happening?
-Describe the current technical situation.
-
-### What concept is involved?
-Give a simple definition and the problem it solves.
-
-### What does this build on?
-Name the earlier notes or explanations this relies on,
-in the past tense. Then state what is new.
-
-### How does it work?
-Explain the mechanism and important components.
-
-### Why does this repository use it?
-Connect it to actual files and execution.
-
-### What should I remember?
-Provide a concise mental model.
-
-### Optional deeper learning
-Provide official documentation and related concepts.
-
-## Build on What Was Already Taught
-
-Knowledge flows downstream. Explain new concepts as
-extensions of ones already covered.
-
-- Say "as you saw in <note>", not "we will cover this later".
-- If a prerequisite was not covered, say "not yet covered"
-  and teach it first.
-- Only reference notes that exist.
-- Close with "Builds on" and "Leads to" links.
-
-## Choose the Right Representation
-
-- Flow or sequence: diagram with arrows.
-- Options or differences: table.
-- Structure: tree.
-- Abstract idea: short analogy, then where the analogy breaks.
-- Mechanism: small worked example with real repository values.
-
-One diagram per concept. Label it with real file paths.
-
-## Context Levels
-
-Level 1: Immediate explanation.
-The minimum required to understand the next action.
-
-Level 2: Working understanding.
-Enough to use, configure and troubleshoot the concept.
-
-Level 3: Engineering understanding.
-Mechanisms, trade-offs, alternatives and failure modes.
-
-Level 4: Advanced knowledge.
-Internals, optimisation, design decisions and recent practices.
-
-Begin with the lowest sufficient level.
-
-Increase depth when the concept is critical,
-repeatedly used or requested by the user.
-
-## Dependency-Aware Teaching
-
-Examples:
-
-Before explaining virtual environments:
-- Explain the runtime and installed packages.
-
-Before explaining package installation:
-- Explain package managers, dependencies and registries.
-
-Before explaining CI pipelines:
-- Explain automated builds, triggers, jobs and stages.
-
-Before explaining an API integration:
-- Explain requests, responses, authentication and interfaces.
-
-Before explaining containers:
-- Explain processes, runtime isolation and images.
-
-These are examples, not rigid lesson plans.
-Adapt the sequence to the actual technology.
-
-## Modern Engineering Practices
-
-When a newer tool or approach appears:
-
-- Explain what problem it solves.
-- Explain the older or simpler alternative.
-- Explain why the current project uses it.
-- Verify current recommendations from official sources.
-- Identify compatibility and adoption trade-offs.
-
-Do not recommend a tool merely because it is newer.
+Say what problem it solves, the older alternative, and why this repo
+uses it. Verify current behaviour from official documentation.
 
 ## Avoid
 
-- Unrelated theory.
-- Excessive jargon.
-- Repeating concepts the user has mastered.
-- Hiding prerequisites.
-- Presenting assumptions as facts.
-- Long explanations when a short mental model is sufficient.
-
-## Learning Assessment
-
-Occasionally ask the user to explain:
-
-- What the component does.
-- Why it is needed.
-- How it connects to the system.
-- What would happen if it failed.
-
-Use corrections to identify gaps and adjust
-the next teaching step.
+Unrelated theory, re-teaching what the ledger marks as learned,
+and "we will cover this later".

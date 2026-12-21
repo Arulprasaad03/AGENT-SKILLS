@@ -1,52 +1,83 @@
 
-# Repository Mental Map
+# Repository Map and Feature Inventory
 
 **Repository:**
 **Purpose:**
-**Status:** VERIFIED / PARTIAL / UNKNOWN
+**Status:** COMPLETE / PARTIAL / STUB
+**Last checked:**
 
 ## 1. What does this system do?
 
-[Short explanation]
+[Two or three sentences. Who uses it and what problem it removes.]
 
 ## 2. How does a user or system interact with it?
 
-[Main entry points]
+[Entry points: CLI, API, library import, UI, scheduled job. Cite paths.]
 
-## 3. Important components
+## 3. Core functionality inventory
 
-| Component | Responsibility | Important files |
-|---|---|---|
-| [Component] | [Purpose] | [Paths] |
+Every feature the repository implements. Include minor ones.
 
-## 4. Main execution flow
+| # | Feature | Tier | One-line job | Entry point (path:symbol) | Depends on | Test it with | Note |
+|---|---|---|---|---|---|---|---|
+| 1 | | FOUNDATION | | | | | [link once written] |
+| 2 | | SUPPORTING | | | | | |
+| 3 | | PERIPHERAL | | | | | |
+
+Tiers: FOUNDATION (project depends on it), SUPPORTING (built on
+foundations), PERIPHERAL (helpers, integrations, packaging).
+
+## 4. Learning order
+
+[Numbered list of feature numbers with the reason each comes
+before the next.]
+
+## 5. Main execution flow
 
 [Trigger] -> [Entry point] -> [Core logic] -> [Result]
+Label arrows with real file paths. Mark inferred parts.
 
-## 5. Configuration flow
+## 6. Configuration flow
 
-[Where configuration originates and how it is consumed]
+[Where configuration originates, how it is loaded, what overrides what.]
 
-## 6. External dependencies
+## 7. External dependencies
 
-[Services, libraries, registries, APIs]
+[Services, libraries, registries, APIs, keys required.]
 
-## 7. Testing and CI/CD
+## 8. Testing and CI/CD
 
-[How correctness and delivery are established]
+[How correctness and delivery are established. Command to run tests.]
 
-## 8. Critical areas
+## 9. Critical areas and risks
 
-[High-impact code and potential failure points]
+[High-impact code and likely failure points.]
 
-## 9. Unknowns
+## 10. Claimed but not found
 
-[Questions that require more investigation]
+[Features the docs promise that the code does not show. Or UNKNOWN items
+and the file that would answer them.]
 
-## 10. What a developer should inspect next
+## 11. Cross-feature picture
 
-[Prioritised investigation list]
+[One diagram showing how the features connect.]
+
+## 12. Cheat sheet (MUST RECALL commands)
+
+| Task | Command | Shell |
+|---|---|---|
+| | | |
+
+## 13. Glossary
+
+| Term | Meaning in this repository |
+|---|---|
+| | |
+
+## 14. Suggested first contribution
+
+[A small, safe change that exercises the main path.]
 
 ## Evidence
 
-[Source files, symbols, tests and official references]
+[Source files, symbols, tests and official references.]

@@ -28,8 +28,13 @@ Feature and skill discovery can vary by harness.
 ## Repository structure
 
 - AGENTS.md: Main behavioural instructions.
-- .agents/skills/: Task-specific workflows.
-- templates/: Reusable knowledge formats.
+- .agents/skills/: Task-specific workflows. The feature-deep-dive
+  skill turns orientation into full feature mastery.
+- .agents/agents/: mentor (primary) plus feature-explorer,
+  command-verifier and learning-assessor subagents.
+- templates/: repository-map.md (index and feature inventory),
+  feature-note.md (story deep dive plus run commands) and
+  learning-assessment.md (recall and hands-on tests).
 - project-workspace/: Local project workspace placeholder.
 
 ## Getting started
@@ -42,6 +47,14 @@ Feature and skill discovery can vary by harness.
 6. Add the target project in a suitable local workspace.
 7. Keep proprietary project information out of public files.
 
+## What you get for a repository
+
+1. Inventory: every feature, tiered, with entry points and
+   how to test each.
+2. Deep dive: one note per feature, told as a story with a
+   coverage ledger.
+3. Run it: verified setup and run commands for each feature.
+
 ## First task
 
 Ask the agent:
@@ -49,7 +62,9 @@ Ask the agent:
 "Investigate the repository like a senior engineer.
 Do not read every file. Build an initial mental model,
 identify critical entry points, trace the main execution
-path, and teach me the reasoning behind your investigation."
+path, and teach me the reasoning behind your investigation.
+Then list every feature, deep dive each one as a story, and give
+me the commands to set up and run it."
 
 ## Design principles
 

@@ -1,201 +1,63 @@
 ---
 name: repo-reconnaissance
-description: Investigate unfamiliar software repositories like an experienced senior engineer. Use when onboarding to a repository, mapping architecture, understanding execution flow, identifying critical components or assessing repository health.
+description: First pass on an unfamiliar repository. Use at the start of any repository onboarding, mastery, overview or "how does this repo work" request. Produces the repository map in at most 12 tool calls, then hands off to feature-deep-dive.
 ---
 
 # Repository Reconnaissance
 
 ## Objective
 
-Build an accurate, useful mental model of an unfamiliar
-repository as efficiently as possible.
+Find what the repository is, where it starts, and where its heart is,
+in at most 12 tool calls. Then hand off. Orientation is never the
+final answer.
 
-Do not read every file sequentially.
+## Steps (in order)
 
-Use progressive investigation: broad understanding first,
-important execution paths next, implementation details last.
+1. Detect environment: OS, shell, runtime versions available.
+2. Read: README, top-level directory listing, project manifest
+   (package.json, pyproject.toml, pom.xml, go.mod, Cargo.toml, *.csproj,
+   or equivalent), lockfile name only, CI config listing.
+3. Identify: purpose, language, framework, type (service, library, CLI,
+   app), consumers, entry points (manifest scripts, main files,
+   CLI definitions, server start).
+4. Trace ONE main execution path:
+   TRIGGER -> ENTRY -> INIT -> CONFIG -> CORE -> EXTERNAL -> RESULT -> ERROR.
+   Cite `path:symbol` at each arrow.
+5. Find the developer loop: install, configure, run, test, build.
+   Record each command with its source file (label SOURCED).
+6. Note engineering quality from what you already read: tests, error
+   handling, logging, security-sensitive areas, CI. Rate each risk
+   CRITICAL, HIGH, MEDIUM, LOW or UNKNOWN, with evidence.
 
-## Working Limits
+## Teach the investigation (this is what makes it senior)
 
-Use at most 12 tool calls before the first summary.
-Read large files in parts. Do not print them whole.
-Trace at most two workflows, then ask before tracing more.
-Label each claim VERIFIED, INFERRED, HYPOTHESIS or UNKNOWN.
+For each important finding, show in 2 to 4 lines:
 
-## Phase 1: Establish Context
+- Noticed: what a senior engineer looks at here.
+- Why it matters: what it reveals about the system.
+- Evidence: `path:line` or command output.
+- Next: what they inspect next, and why that one.
 
-Discover:
+The user should learn the investigation habit, not only the result.
 
-- Repository purpose.
-- Main language and frameworks.
-- Application, library, service or package type.
-- Intended consumers.
-- Distribution and deployment method.
-- Supported runtime and operating systems.
-- Repository instructions and documentation.
+## Output
 
-Inspect relevant files such as:
+Fill `.mastery/00-repository-map.md` from templates/repository-map.md,
+sections 1, 2, 5, 6, 7, 8, 9. Leave inventory sections to
+feature-deep-dive.
 
-- README and documentation.
-- Project manifests and lockfiles.
-- Package metadata.
-- Directory structure.
-- Configuration files.
-- Build and release files.
+In chat: purpose in two lines, entry points, the main path diagram,
+and the developer-loop commands. Show briefly what you inspected and why.
 
-Explain why each inspected file matters.
+## Rules
 
-## Phase 2: Identify the Important Areas
+- Do not read every file. Choose files by information value.
+- Do not infer behaviour from file or folder names alone.
+- Distinguish documented architecture from implemented architecture.
+- Labels and hard rules: AGENTS.md sections 5 and 6.
+- Do not modify code.
 
-Classify the repository into:
+## Hand-off
 
-- Entry points.
-- Core business logic.
-- Configuration.
-- Internal interfaces.
-- External integrations.
-- Data models.
-- Error handling.
-- Tests.
-- CI/CD.
-- Packaging and release.
-
-Do not assume every repository uses the same structure.
-
-Identify the most important files and explain their roles.
-
-## Phase 3: Trace Execution
-
-Select important user-facing or system-facing workflows.
-
-Trace each workflow:
-
-TRIGGER
--> ENTRY POINT
--> INITIALISATION
--> CONFIGURATION
--> CORE LOGIC
--> EXTERNAL DEPENDENCIES
--> RESULT
--> ERROR HANDLING
-
-Follow actual function calls, imports, configuration
-and runtime behaviour.
-
-Cite exact file paths and symbols.
-
-If static inspection is insufficient, propose a safe
-runtime experiment or test.
-
-## Phase 4: Investigate Architecture
-
-Determine:
-
-- Component responsibilities.
-- Dependency relationships.
-- Data flow.
-- Control flow.
-- Configuration flow.
-- External system boundaries.
-- Important abstractions.
-- Coupling and possible failure points.
-
-Create a simple architecture diagram where useful.
-
-Distinguish implemented architecture from intended
-architecture described in documentation.
-
-## Phase 5: Investigate Engineering Quality
-
-Inspect:
-
-- Test coverage and test organisation.
-- Error handling.
-- Logging and observability.
-- Security-sensitive areas.
-- Dependency management.
-- Version compatibility.
-- CI/CD quality.
-- Build and release process.
-- Documentation completeness.
-
-Do not claim a weakness without evidence.
-
-Classify findings by:
-- Critical.
-- High.
-- Medium.
-- Low.
-- Unknown.
-
-Explain the reasoning behind each priority.
-
-## Phase 6: Understand the Developer Workflow
-
-Find how a developer:
-
-1. Obtains the repository.
-2. Configures the environment.
-3. Installs dependencies.
-4. Runs the software.
-5. Runs tests.
-6. Makes changes.
-7. Validates changes.
-8. Builds the package.
-9. Publishes or deploys it.
-
-Identify differences between local development,
-CI execution and consumer installation.
-
-## Phase 7: Teach the Investigation
-
-For each major finding, show:
-
-- What a senior engineer notices.
-- Why that observation matters.
-- What evidence supports it.
-- What they inspect next.
-- What concept the user should learn.
-- What question the user should be able to answer.
-
-Make the investigation process visible.
-
-When a finding depends on a concept already taught,
-name the earlier note and build on it.
-For example: "As in the package-manager note, ...".
-Show the execution path as a diagram with file paths.
-Use a table for the important-file map.
-
-## Required Deliverables
-
-Create or update:
-
-1. Repository overview.
-2. Important-file map.
-3. Architecture and execution-flow map.
-4. Developer workflow.
-5. CI/CD overview.
-6. Critical unknowns and risks.
-7. Learning sequence.
-8. Next investigation priorities.
-
-Keep the main overview concise.
-
-Put deeper details in focused files.
-
-## Important Constraints
-
-Do not modify code during initial reconnaissance
-unless explicitly requested.
-
-Do not mistake successful installation for
-successful functional integration.
-
-Do not infer runtime behaviour solely from filenames.
-
-Use tests, execution traces and source evidence
-to validate important conclusions.
-
-If a search finds nothing twice, report UNKNOWN
-and name the file that would answer it.
-Stop when the deliverables are complete.
+Immediately continue with feature-deep-dive Part 1 (inventory).
+Do not stop at "the main scripts and main functions".
