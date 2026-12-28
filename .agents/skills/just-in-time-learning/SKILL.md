@@ -25,6 +25,14 @@ without the concept. Otherwise skip it.
    - Remember: one-line mental model.
 5. Add one line to `.mastery/ledger.md`: concept, date, note it appeared in.
 
+## Make it stick
+
+Open the block with the problem, not the definition: the simple way,
+where it breaks, then the concept as the fix. Add one concrete example,
+a small ASCII diagram and one thing to try. These three may go past the
+12-line cap. For depth level 2 or 3, or if the user is still lost, use
+the first-principles-teaching skill or the teacher agent.
+
 ## Depth levels
 
 1. Enough for the next step (default).

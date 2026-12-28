@@ -5,8 +5,8 @@ VS Code Copilot.
 
 ## Layout
 
-- .github/skills/: the five skills (read by the Copilot harness).
-- .github/agents/: mentor plus three subagents as *.agent.md.
+- .github/skills/: the six skills (read by the Copilot harness).
+- .github/agents/: mentor, teacher and three subagents as *.agent.md.
 - AGENTS.md: main instructions (root file).
 - templates/: repository-map, feature-note, learning-assessment.
 
@@ -16,6 +16,7 @@ VS Code Copilot.
    you open in VS Code (or open this folder and add the target repo).
 2. Local sessions only: enable chat.useAgentsMdFile in settings.
 3. In Copilot Chat, choose the agent "mentor" in agent picker.
+   Choose "teacher" when you want a lesson instead.
 4. Ask: "Investigate the repository, list every feature, deep dive each
    as a story, and give me verified run commands."
 

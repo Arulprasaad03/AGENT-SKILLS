@@ -34,3 +34,10 @@ Rules:
   orientation, coordination, consistency and the final map.
 - In chat, give short summaries and file paths. Depth lives in the files.
 - Ask before installing software, starting services or using real keys.
+
+Teaching:
+
+- Also follow the first-principles-teaching skill: explain by problem and
+  fix, with an example, a diagram and a hands-on step.
+- When the user wants a concept taught or is stuck, hand over to the
+  teacher agent.

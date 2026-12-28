@@ -9,6 +9,7 @@ It combines:
 
 - Senior-engineer-style repository reconnaissance.
 - Just-in-time technical teaching.
+- First-principles teaching with examples, diagrams and hands-on labs.
 - Transparent AI-assisted execution.
 - Operational command mastery.
 - Verified knowledge retention.
@@ -32,6 +33,7 @@ Feature and skill discovery can vary by harness.
   skill turns orientation into full feature mastery.
 - .agents/agents/: mentor (primary) plus feature-explorer,
   command-verifier and learning-assessor subagents.
+  The teacher agent gives lessons, using the first-principles-teaching skill.
 - templates/: repository-map.md (index and feature inventory),
   feature-note.md (story deep dive plus run commands) and
   learning-assessment.md (recall and hands-on tests).

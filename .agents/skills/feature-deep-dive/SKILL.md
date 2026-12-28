@@ -90,6 +90,14 @@ others build on it. State the reason for each ordering step.
 
 For each feature, in learning order.
 
+### Start with the problem chain
+
+Before the story, show why the feature exists, using the
+first-principles-teaching skill: the naive version, what breaks, the fix,
+the next problem, until you reach what the code does. A diagram at
+each rung. Rungs not supported by code, history or docs are labelled
+INFERRED or marked as illustration.
+
 ### The story method
 
 Follow ONE concrete thing through the feature from start to end.
@@ -130,6 +138,7 @@ A deep dive is not finished until it contains:
 - The design trade-off: what was chosen, what the alternative was,
   and what each costs.
 - How it connects to the features around it.
+- The problem chain that leads to the design, with a diagram per rung.
 
 ### Coverage ledger (mandatory)
 
@@ -192,6 +201,10 @@ in their own project.
    to expect, and what it teaches.
 8. Troubleshoot: the three most likely errors, cause and fix.
 9. Cleanup: how to undo it.
+10. Hands-on lab: climb the problem chain. For each rung: predict, do,
+    observe, break, fix, explain. End with a from-scratch exercise done
+    without notes. Include what the operating system shows underneath
+    (process, port, file, log).
 
 ### Command honesty
 
@@ -263,6 +276,8 @@ After all features, add a short closing section to the repository map:
 ## Self-check before declaring a feature done
 
 - [ ] Story follows one concrete example with real values.
+- [ ] Problem chain comes first, with a diagram at each rung.
+- [ ] Hands-on lab has predict, observe and break steps.
 - [ ] Every step has Who, What, Why, Doubt and If it broke.
 - [ ] Coverage ledger accounts for every symbol.
 - [ ] Config keys and environment variables are listed.

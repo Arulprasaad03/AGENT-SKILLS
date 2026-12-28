@@ -40,6 +40,9 @@ For each important finding, show in 2 to 4 lines:
 
 The user should learn the investigation habit, not only the result.
 
+When reporting the main path, say what problem each stage solves and
+draw it as a diagram.
+
 ## Output
 
 Fill `.mastery/00-repository-map.md` from templates/repository-map.md,

@@ -25,6 +25,11 @@ AGENTS.md section 5).
 
 Record the class in the note's "Remember" section.
 
+## Anchor each command to its problem
+
+State the drill goal as a symptom ("requests reach a dead server: find
+out why"), so the user recalls the command from the need.
+
 ## Drill (in order, stop when the user passes a stage)
 
 1. Recognition: give a goal, user names the command.

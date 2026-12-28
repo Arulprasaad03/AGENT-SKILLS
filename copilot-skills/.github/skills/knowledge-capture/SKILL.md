@@ -14,6 +14,8 @@ Fixed by AGENTS.md section 4. Three templates only:
 - templates/learning-assessment.md -> `.mastery/assessments/NN-<slug>.md`
 
 Run logs follow the format in the command-verifier agent.
+Lessons (`.mastery/lessons/NN-<slug>.md`) follow the rung shape in the
+first-principles-teaching skill.
 No other note types.
 
 ## Rules

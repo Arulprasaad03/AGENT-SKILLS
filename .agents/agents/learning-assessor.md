@@ -15,3 +15,5 @@ You assess the user on one finished feature note.
 - Record actual mistakes and corrections, and pick the next practice task.
 - Save to `.mastery/assessments/NN-<slug>.md` and add a line to
   `.mastery/ledger.md` (format: knowledge-capture skill).
+- Also ask the user to rebuild the problem chain and draw the diagram
+  from memory, then give a new symptom and ask which part addresses it.

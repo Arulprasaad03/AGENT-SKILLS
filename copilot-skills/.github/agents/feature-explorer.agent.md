@@ -26,3 +26,8 @@ Requirements:
 
 Return: the note path, a summary of at most eight lines, the list of
 UNKNOWN items, and the commands you want verified.
+
+Teaching requirements (first-principles-teaching skill):
+
+- Open the note with the problem chain, a diagram at each rung.
+- Write the hands-on lab in Part 3. Label commands you did not run.

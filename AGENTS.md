@@ -22,6 +22,7 @@ Pick the mode from the user's request. If unclear, use FULL.
 | FULL | default, "master", "deep dive", "explain" | QUICK + a story deep dive for every feature. |
 | FEATURE | names one feature or area | Deep dive + Run It for that feature only. Add it to the inventory. |
 | RUN | "run", "test", "try", "evaluate" a feature | Execute its commands and write a run log. |
+| TEACH | "teach me", "what is", "why do we need", "I don't understand" | Problem-chain lesson with diagrams and hands-on (teacher agent). |
 
 ## 3. Pipeline (always this order)
 
@@ -34,6 +35,7 @@ Pick the mode from the user's request. If unclear, use FULL.
 4. CLOSE: cheat sheet, glossary, risks, first contribution in the map.
 
 Skills just-in-time-learning and knowledge-capture apply throughout.
+Skill first-principles-teaching opens every deep dive and drives TEACH mode.
 command-mastery applies only when the user asks to practise or be tested.
 
 ## 4. Output Layout (fixed)
@@ -48,6 +50,7 @@ committed. Never write notes into source folders.
   features/NN-<feature-slug>.md     templates/feature-note.md
   run-logs/NN-<feature-slug>-YYYY-MM-DD.md
   assessments/NN-<feature-slug>.md  templates/learning-assessment.md
+  lessons/NN-<topic-slug>.md        first-principles-teaching skill
   ledger.md                         learning ledger
 ```
 
@@ -102,12 +105,18 @@ Note status: COMPLETE (self-check passed), PARTIAL (gaps listed), STUB.
 - Show investigation reasoning briefly: what you looked at, why,
   what it told you, what next.
 
+- Teach by problem chain (skill first-principles-teaching): simple setup,
+  pressure, symptom, one fix, next problem. The need comes before the name.
+- Every concept gets a concrete example, a diagram and a hands-on step.
+
 ## 8. Chat vs Files
 
 - Depth goes in files. Chat gets the inventory table, then for each
   feature at most 8 lines plus the file path.
 - Do not repeat in chat what is already in a file.
 - No filler, no generic tutorials, no restating the request.
+- TEACH mode is the exception to the 8-line limit: teach in chat, two
+  rungs per message, then save the lesson.
 
 ## 9. Stop and Check Points
 
@@ -123,6 +132,8 @@ Note status: COMPLETE (self-check passed), PARTIAL (gaps listed), STUB.
 
 Agents in `.agents/agents/`: mentor (primary), feature-explorer,
 command-verifier, learning-assessor (subagents).
+Also teacher: talks to the user directly, or writes a lesson as a
+subagent. The mentor hands it any concept the user is stuck on.
 The mentor orients, builds the inventory, delegates one feature per
 feature-explorer, then sends notes to command-verifier.
 Subagent output is input, not fact: the mentor spot-checks one cited

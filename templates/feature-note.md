@@ -15,6 +15,20 @@
 [What it is, what problem forced it to exist, who uses it.
 Three sentences at most.]
 
+## 1a. Why it exists: the problem chain
+
+[One block per rung. Start with the naive version.]
+
+### Rung 1: [problem in plain words]
+- **Where we are:**
+- **Pressure and symptom:**
+- **Fix:** [one new part, and the simpler fix that was not enough]
+- **New problem:**
+
+```
+[diagram of the system now, new part marked (NEW)]
+```
+
 ## 2. The cast
 
 Components as characters. One job each. Keep these names for the
@@ -151,6 +165,16 @@ Minimum config:
 - **Do:** [command or change]
 - **Expect:** [exact failure]
 - **Learn:** [what it proves about the design]
+
+## Hands-on lab
+
+| Rung | Predict | Do (command, shell) | Observe | Break | Fix | Label |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+
+**From scratch:** [exercise to do without notes]
+
+**Under the hood:** [process, port, file or log to inspect]
 
 ## Troubleshooting
 

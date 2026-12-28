@@ -57,3 +57,9 @@ The final working commands only, in order, as one copy-paste block.
 ```
 
 Return the log path, a three-line result, and anything needing approval.
+
+## Hands-on lab
+
+Also run the note's lab rung by rung, including each deliberate break,
+within the safety rules above. Record the symptom seen before the fix
+and after it. Mark rungs you could not run as BLOCKED, with the reason.
